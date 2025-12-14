@@ -1,0 +1,13 @@
+# XAMPP / PHP
+vendor/
+node_modules/
+.env
+*.log
+
+# Uploads & cache
+image/
+razorpay-php-master/
+
+# OS files
+.DS_Store
+Thumbs.db
